@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "155650424768",
+    "project_id": "desiyaar-54c53",
+    "storage_bucket": "desiyaar-54c53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155650424768:android:c2602c23f77f61aca89225",
+        "android_client_info": {
+          "package_name": "desi.Yaar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCj5i5ZHAvgHHgZd3XpJE349WBNCyGTfyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

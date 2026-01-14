@@ -1,0 +1,2 @@
+NSLocationWhenInUseUsageDescription = "Please allow permission to accees location to find nearby DesiYaar";
+PermissionGroupNotification = "For new msgs please allow notifrications";
